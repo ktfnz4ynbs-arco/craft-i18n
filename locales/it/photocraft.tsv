@@ -3762,3 +3762,115 @@ navigator	Zoom	Zoom
 	Each	Ciascuno
 	The saved panel layout could not be restored.	Impossibile ripristinare la disposizione dei pannelli salvata.
 	It has been preserved. Editing panels or resetting the workspace will replace it.	È stata conservata. Modificando i pannelli o reimpostando l’area di lavoro verrà sostituita.
+cameraRaw	Before (Y)	Prima (Y)
+cameraRaw	Cancel	Annulla
+	Cancelled opening {name}	Apertura di {name} annullata
+cameraRaw	Cancelled opening {name}	Apertura di {name} annullata
+	Cancelled {label}	{label} annullato
+cameraRaw	Cancelled {label}	{label} annullato
+	Centre the gradient (offset 0, 0)	Centra la sfumatura (scostamento 0, 0)
+smartSvg	Choose executable…	Scegli eseguibile…
+smartSvg	Choose the application used to edit this SVG:	Scegli l'applicazione con cui modificare questo SVG:
+	Click to fill similar colours	Fai clic per riempire i colori simili
+	Click to restore the current colour	Fai clic per ripristinare il colore attuale
+	Click to sample the foreground colour  ·  {key}-click for background	Fai clic per campionare il colore di primo piano  ·  {key}-clic per lo sfondo
+	Color Blindness — Deuteranopia-type	Daltonismo: tipo deuteranopia
+	Color Blindness — Protanopia-type	Daltonismo: tipo protanopia
+cameraRaw	Color Priority	Priorità al colore
+	Convert to Shape…	Converti in forma…
+	Default colours (D)	Colori predefiniti (D)
+cameraRaw	Developing {name}	Sviluppo di {name}
+	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} centre) · Space moves while drawing · arrows nudge · X swaps orientation · {commit} commits · Esc cancels	Trascina un riquadro di ritaglio · trascina all'interno per spostarlo · i bordi ridimensionano (proporzioni {ratio}, centro {centre}) · Spazio sposta durante il disegno · le frecce spostano di poco · X scambia l'orientamento · {commit} conferma · Esc annulla
+	Drag around the centre to rotate the view  ·  Shift constrains to 15°	Trascina attorno al centro per ruotare la vista  ·  Maiusc vincola a 15°
+	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click to delete.	Trascina sull'immagine per aggiungere un vincolo; Maiusc per orizzontale/verticale; clic destro per eliminare.
+smartSvg	Edit SVG Smart Object	Modifica oggetto avanzato SVG
+	Enable animations	Attiva le animazioni
+	Exported {n} files	{n} file esportati
+	Fit Layer on Screen	Adatta livello allo schermo
+cameraRaw	Full-resolution preview unavailable	Anteprima a piena risoluzione non disponibile
+	Gradient-corrected interpolation: sharp and fast, with some colour fringing on fine detail.	Interpolazione con correzione del gradiente: nitida e veloce, con qualche frangia di colore sui dettagli fini.
+cameraRaw	Grain	Grana
+cameraRaw	Highlight Clipping Warning (O)	Avviso di ritaglio delle luci (O)
+cameraRaw	Highlight Priority	Priorità alle luci
+	Hirakawa–Parks: the cleanest edges and the least colour fringing, the slowest.	Hirakawa–Parks: i bordi più puliti e meno frange di colore, il più lento.
+	How the camera's colour filter mosaic is filled in. It is applied when the file opens; the preview shows the method it was opened with.	Come viene completato il mosaico del filtro colore della fotocamera. Si applica all'apertura del file; l'anteprima mostra il metodo con cui è stato aperto.
+	Internet Standard RGB	RGB standard per Internet
+	Inverse Selection	Inverti selezione
+	Legacy Macintosh RGB	RGB Macintosh precedente
+cameraRaw	Load settings from a Camera Raw .xmp file	Carica impostazioni da un file .xmp di Camera Raw
+cameraRaw	Load Settings…	Carica impostazioni…
+cameraRaw	Loaded RAW Develop settings from {file}	Impostazioni di sviluppo RAW caricate da {file}
+	New Window for Document	Nuova finestra per il documento
+cameraRaw	Noise Reduction	Riduzione del rumore
+	Not a web colour: click for the nearest web colour	Non è un colore web: fai clic per il colore web più vicino
+cameraRaw	OK	OK
+cameraRaw	Open	Apri
+	Open a document to select a colour range.	Apri un documento per selezionare un intervallo di colori.
+cameraRaw	Opened {name}	{name} aperto
+smartSvg	Other application	Altra applicazione
+	Out of gamut for printing: click for the nearest printable colour	Fuori gamma per la stampa: fai clic per il colore stampabile più vicino
+cameraRaw	Paint Overlay	Sovrapposizione pittura
+smartSvg	PhotoCraft (internal editor)	PhotoCraft (editor interno)
+	Quick Export As PNG	Esportazione rapida come PNG
+cameraRaw	RAW Develop ({name})	Sviluppo RAW ({name})
+cameraRaw	RAW Develop Filter ({layer})	Filtro Sviluppo RAW ({layer})
+cameraRaw	RAW Develop isn't open	Sviluppo RAW non è aperto
+	Refine Edge…	Migliora bordo…
+	Remember to turn off the printer's own colour management in Print Settings…	Ricorda di disattivare la gestione del colore della stampante nelle Impostazioni di stampa…
+	Reset Essentials	Ripristina Essenziali
+	Rounded Rectangle Tool	Strumento rettangolo arrotondato
+	Sample: foreground colour	Campione: colore di primo piano
+	Save cancelled	Salvataggio annullato
+cameraRaw	Save Settings…	Salva impostazioni…
+cameraRaw	Save these settings as a Camera Raw .xmp file	Salva queste impostazioni come file .xmp di Camera Raw
+smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in PhotoCraft.	Salva nel file SVG aperto. Ogni modifica salvata diventa un passo di annullamento in PhotoCraft.
+	Select Layer Under Cursor	Seleziona il livello sotto il cursore
+cameraRaw	Shadow Clipping Warning (U)	Avviso di ritaglio delle ombre (U)
+cameraRaw	Sharpening	Nitidezza
+cameraRaw	Show Lab Color Readouts	Mostra valori colore Lab
+cameraRaw	Show Red at 3 o'clock	Mostra il rosso a ore 3
+cameraRaw	Show Selected Region	Mostra area selezionata
+cameraRaw	Show Skin Tone Indicator	Mostra indicatore della tonalità della pelle
+cameraRaw	Show Vectorscope	Mostra vettorscopio
+smartSvg	Stop syncing this Smart Object	Interrompi la sincronizzazione di questo oggetto avanzato
+smartSvg	SVG editor opened. Save the SVG to update this Smart Object.	Editor SVG aperto. Salva l'SVG per aggiornare questo oggetto avanzato.
+	Swap colours (X)	Scambia colori (X)
+	The fastest and the softest, with colour fringing on fine detail.	Il più veloce e il più morbido, con frange di colore sui dettagli fini.
+	Tile Horizontally	Affianca orizzontalmente
+	Tile Vertically	Affianca verticalmente
+cameraRaw	Tone Histogram	Istogramma tonale
+smartSvg	Updates wait while another document or an editing dialog is active.	Gli aggiornamenti attendono mentre è attivo un altro documento o una finestra di modifica.
+	Uses the foreground and background colours.	Usa i colori di primo piano e di sfondo.
+cameraRaw	Vignetting	Vignettatura
+cameraRaw	White Balance: As Shot	Bilanciamento del bianco: come scattato
+	Working CMY Plate	Lastra CMY di lavoro
+	{label} is writing the file and can no longer be cancelled	{label} sta scrivendo il file e non può più essere annullato
+@plural	{n} document|{n} documents	{n} documento|{n} documenti
+@plural	{n} pixel|{n} pixels	{n} pixel|{n} pixel
+cameraRaw	Canceled opening {name}	Apertura di {name} annullata
+cameraRaw	Canceled {label}	{label} annullato
+	Check Again	Controlla di nuovo
+	Checking for updates…	Controllo aggiornamenti…
+	Could not check for updates.	Impossibile controllare gli aggiornamenti.
+	Installed version: {version}	Versione installata: {version}
+	Open Download Page	Apri la pagina di download
+	PhotoCraft is up to date.	PhotoCraft è aggiornato.
+	PhotoCraft Updates	Aggiornamenti di PhotoCraft
+	PhotoCraft {version} is available.	È disponibile PhotoCraft {version}.
+	Release Notes	Note di rilascio
+	Update and Restart	Aggiorna e riavvia
+	Updates have not been checked yet.	Gli aggiornamenti non sono ancora stati controllati.
+	A command was cancelled or stopped during batch processing. Continue with the next file or stop?	Un comando è stato annullato o interrotto durante l'elaborazione in batch. Continuare con il file successivo o fermarsi?
+	Set 	Imposta
+	browser preset storage timed out	la memorizzazione dei preset nel browser è scaduta
+	Export As: {n} layers	Esporta come: {n} livelli
+liquify	Rate	Velocità
+	Add Path to Selection	Aggiungi tracciato alla selezione
+	Arrange Panels	Disponi pannelli
+	Close Other Panels in Group	Chiudi gli altri pannelli del gruppo
+	Fill from History	Riempi dalla cronologia
+	Load Luminosity	Carica luminosità
+	Minimize Panel	Riduci pannello
+	Open Panel in Own Window	Apri pannello in una finestra separata
+	Subtract Path from Selection	Sottrai tracciato dalla selezione
+	Target Layer Mask	Maschera del livello di destinazione
