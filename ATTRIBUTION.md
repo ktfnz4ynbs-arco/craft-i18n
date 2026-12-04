@@ -265,9 +265,10 @@ Migrated 1,010 previously missing rows for `ar`, `az`, `bs`, `cs`, `da`, `de`, `
 
 ## Italian: remaining WordCraft and shared rows
 
-The 46 WordCraft rows and 11 shared rows (`theme` Appearance, AutoSave, file-size units) that `it`
-still lacked: @ktfnz4ynbs-arco with Claude Code, AI-assisted, clean-room, not recorded as
-native-reviewed.
+The 46 WordCraft rows and 10 shared rows (`theme` Appearance, file-size units) that `it` still
+lacked: @ktfnz4ynbs-arco with Claude Code, AI-assisted, clean-room, not recorded as
+native-reviewed. The shared AutoSave row is not a new translation: it moved unchanged from
+`locales/it/wordcraft.tsv`, where it came with the WordCraft migration (see the `it` row above).
 
 ## Language data
 
